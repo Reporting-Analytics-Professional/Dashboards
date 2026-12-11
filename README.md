@@ -15,4 +15,6 @@ Agent stats dashboard that displays department and agent level performance stati
 
 ## Headcount and Attrition:
 
+**[Under Construction]**
 
+![Headcount and Attrition](https://github.com/Reporting-Analytics-Professional/Dashboards/blob/main/Headcount%20and%20Attrition.png)
