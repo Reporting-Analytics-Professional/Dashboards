@@ -13,4 +13,6 @@ Agent stats dashboard that displays department and agent level performance stati
 ![Customer Care Stats Dashboard](https://github.com/Reporting-Analytics-Professional/Dashboards-and-Reports/blob/main/Customer%20Care%20Stats%20Dashboard.jpg)
 
 
+## Headcount and Attrition:
+
 
