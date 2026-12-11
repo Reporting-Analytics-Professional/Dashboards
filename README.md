@@ -10,3 +10,10 @@ Customer Care Stats Dashboard:
 The Customer Care Stats Dashboard tracks metrics at the department, team, and agent level. The Dashboard is driven by Pivot table charts and slicers. Using the slicers allows the user to easily filter data criteria and changing the text displayed in the "Week Ending:" drop down enables the user to review historical metrics. 
 
 ![Customer Care Stats Dashboard](https://github.com/Reporting-Analytics-Professional/Dashboards-and-Reports/blob/main/Customer%20Care%20Stats%20Dashboard.jpg)
+
+Subscription Cancelation Report:
+
+
+
+![Customer Care Stats Dashboard](https://github.com/Reporting-Analytics-Professional/Dashboards-and-Reports/blob/main/Subscription%20Cancelation%20Report.jpg)
+
