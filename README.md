@@ -1,4 +1,4 @@
-# Dashboards-and-Reports
+# Dashboards
 Attendance Line Tracking:
 
 The Attendance Line Tracking workbook does more than just track attendance events; it also contains a point system to ease the burden of supervisors' manually tracking it separately. This workbook features a dashboard that summarizes all attendance information by agent and is automated from a single dropdown menu.
@@ -11,9 +11,5 @@ The Customer Care Stats Dashboard tracks metrics at the department, team, and ag
 
 ![Customer Care Stats Dashboard](https://github.com/Reporting-Analytics-Professional/Dashboards-and-Reports/blob/main/Customer%20Care%20Stats%20Dashboard.jpg)
 
-Subscription Cancelation Report:
 
-
-
-![Customer Care Stats Dashboard](https://github.com/Reporting-Analytics-Professional/Dashboards-and-Reports/blob/main/Subscription%20Cancelation%20Report.jpg)
 
