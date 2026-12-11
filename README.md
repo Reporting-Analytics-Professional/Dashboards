@@ -8,7 +8,7 @@ The Attendance Line Tracking workbook does more than just track attendance event
 
 ## Customer Care Stats Dashboard:
 
-The Customer Care Stats Dashboard tracks metrics at the department, team, and agent level. The Dashboard is driven by Pivot table charts and slicers. Using the slicers allows the user to easily filter data criteria and changing the text displayed in the "Week Ending:" drop down enables the user to review historical metrics. 
+Agent stats dashboard that displays department and agent level performance statistics. This dashboard is dynamic; allowing easy comparisons between agents, teams, and country. Utilizing the week ending drop down menu will change the data based on the date chosen. This dashboard is heavily dependent on Pivot table and slicers for the final output. However, the collection of data comes from multiple resources that are brought together by advanced array formulas that utilizes sumifs, countifs,  averageifs , concatenante, and Vlookup.
 
 ![Customer Care Stats Dashboard](https://github.com/Reporting-Analytics-Professional/Dashboards-and-Reports/blob/main/Customer%20Care%20Stats%20Dashboard.jpg)
 
