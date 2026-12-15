@@ -2,16 +2,15 @@
 
 ### Attendance Line Tracking:
 
-The Attendance Line Tracking workbook does more than just track attendance events; it also contains a point system to ease the burden of supervisors' manually tracking it separately. This workbook features a dashboard that summarizes all attendance information by agent and is automated from a single dropdown menu.
+The Attendance Line Tracking workbook does more than just track attendance events; it also includes a point system to ease the burden on supervisors who would otherwise have to track it manually. This workbook features a dashboard that summarizes all attendance information by agent and is automated via a single dropdown menu.
 ![Attendance Line Tracking](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Attendance%20Line%20Tracking.jpg)
 
-### Customer Care Stats Dashboard:
+### Customer Care Stats:
 
-Agent stats dashboard that displays department and agent level performance statistics. This dashboard is dynamic; allowing easy comparisons between agents, teams, and country. Utilizing the week ending drop down menu will change the data based on the date chosen. This dashboard is heavily dependent on Pivot table and slicers for the final output. However, the collection of data comes from multiple resources that are brought together by advanced array formulas that utilizes sumifs, countifs,  averageifs , concatenante, and Vlookup.
+The Agent Stats dashboard displays department- and agent-level performance statistics. It is dynamic, enabling easy comparisons across agents, teams, and countries. The week-ending drop-down menu updates the data based on the selected date. The dashboard relies heavily on Pivot tables and slicers for the final output. However, the data is collected from multiple sources and consolidated using advanced array formulas, including SUMIFS, COUNTIFS, AVERAGEIFS, CONCATENATE, and VLOOKUP.
 ![Customer Care Stats Dashboard](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Customer%20Care%20Stats%20Dashboard.jpg)
 
 ### Headcount and Attrition:
 
-This dashboard provides a high-level overview of Contact Center staff, which includes average tenure, monthly attrition percentage, headcount broken out by job title, active schedules, and finally the allotment of available licenses for Glance; a product to provide remote desktop support.  
+The Headcount and Attrition dashboard provides a high-level overview of Contact Center staff, including average tenure, monthly attrition rate, headcount by job title, active schedules, and the allocation of available Glance licenses, a remote desktop support product.
 ![Headcount and Attrition](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Headcount%20and%20Attrition.png)
-#
