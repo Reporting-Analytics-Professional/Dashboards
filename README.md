@@ -22,5 +22,8 @@ The Headcount and Attrition dashboard provides a high-level overview of Contact 
 <h1 align="center">Additional Links</h1>
 
 <h1 align="center">
- <a href="https://github.com/Reporting-Analytics-Professional/Reports">Reports</a>  <a href="https://github.com/Reporting-Analytics-Professional/Templates">Templates</a>  <a href="https://github.com/Reporting-Analytics-Professional/Presentations">Presentations</a> 
+<a href="https://github.com/Reporting-Analytics-Professional/Reporting-Analytics-Professional">Bio</a> 
+<a href="https://github.com/Reporting-Analytics-Professional/Reports">Reports</a>
+<a href="https://github.com/Reporting-Analytics-Professional/Templates">Templates</a>
+<a href="https://github.com/Reporting-Analytics-Professional/Presentations">Presentations</a> 
 </h1>
