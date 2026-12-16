@@ -19,7 +19,6 @@ The Headcount and Attrition dashboard provides a high-level overview of Contact 
 ![Headcount and Attrition](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Headcount%20and%20Attrition.png)
 
 <BR>
-<BR>
 <h1 align="center">Additional Links</h1>
 
 <h1 align="center">
