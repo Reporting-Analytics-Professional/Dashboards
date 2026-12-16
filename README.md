@@ -17,3 +17,11 @@ The Agent Stats dashboard displays department- and agent-level performance stati
 The Headcount and Attrition dashboard provides a high-level overview of Contact Center staff, including average tenure, monthly attrition rate, headcount by job title, active schedules, and the allocation of available Glance licenses, a remote desktop support product.
 
 ![Headcount and Attrition](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Headcount%20and%20Attrition.png)
+
+<BR>
+<BR>
+<h1 align="center">Additional Links</h1>
+
+<h1 align="center">
+ <a href="https://github.com/Reporting-Analytics-Professional/Reports">Reports</a>  <a href="https://github.com/Reporting-Analytics-Professional/Templates">Templates</a>  <a href="https://github.com/Reporting-Analytics-Professional/Presentations">Presentations</a> 
+</h1>
